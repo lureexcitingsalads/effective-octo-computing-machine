@@ -1,0 +1,8 @@
+{
+  "name": "mechanical-starter",
+  "title": "Mechanical starter pack (sample)",
+  "version": "0.1.0",
+  "description": "Small hand-written sample showing the pack format. Replace or extend with your own shop notes, manuals and course material.",
+  "license": "Your own content",
+  "weight": "1.5"
+}

@@ -1,0 +1,4 @@
+packs/
+*.kbpack
+*.kbpack.partial
+dumps/
